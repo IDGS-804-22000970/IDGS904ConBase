@@ -1,0 +1,39 @@
+@model IDGS904ConBase.Models.Maestro
+
+@{
+    ViewBag.Title = "Eliminar";
+}
+
+<h2>Eliminar Maestro</h2>
+
+<h3>¿Deseas eliminar este registro?</h3>
+
+<hr />
+
+<p>
+    <b>Nombre:</b> @Model.Nombre
+</p>
+
+<p>
+    <b>Apellido Paterno:</b> @Model.Apaterno
+</p>
+
+<p>
+    <b>Apellido Materno:</b> @Model.Amaterno
+</p>
+
+<p>
+    <b>Edad:</b> @Model.Edad
+</p>
+
+@using (Html.BeginForm())
+{
+    <input type="submit"
+           value="Eliminar"
+           class="btn btn-danger" />
+}
+
+<br />
+<br />
+
+@Html.ActionLink("Cancelar", "Index")

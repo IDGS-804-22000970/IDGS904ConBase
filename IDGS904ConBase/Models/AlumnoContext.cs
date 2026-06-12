@@ -14,6 +14,7 @@ namespace IDGS904ConBase.Models
         { 
         }
         public DbSet<Alumno> Alumnos { get; set; }
+        public DbSet<Maestro> Maestros { get; set; }
 
     }
 }
